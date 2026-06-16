@@ -1884,10 +1884,28 @@
 		(uuid "004cbaaa-0056-4ed1-9b42-cecf97a724c9")
 	)
 	(junction
+		(at 223.52 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00731b89-34fe-4b3e-abe2-8bf9d8fd1250")
+	)
+	(junction
+		(at 207.01 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0466c4d6-e4c4-437b-9111-2633affb1aa2")
+	)
+	(junction
 		(at 242.57 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "108a0354-9e3a-4d7e-80df-4c838e22c9bb")
+	)
+	(junction
+		(at 240.03 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "143af13b-ea0f-41d8-921b-f104cc5f11e4")
 	)
 	(junction
 		(at 132.08 139.7)
@@ -1902,52 +1920,46 @@
 		(uuid "1f3a4e5c-506e-4a16-ad60-6a8ac60b7a9b")
 	)
 	(junction
-		(at 223.52 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23525733-ab26-4820-bc81-f7318046879d")
-	)
-	(junction
 		(at 205.74 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "25a2798a-9b80-4e50-9f56-2f741bd8216c")
 	)
 	(junction
-		(at 207.01 143.51)
+		(at 190.5 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3e6bd9ba-d8be-4bd2-b33e-7fcc7094469d")
+		(uuid "28e15236-cc6a-4a28-a049-37c01c516ba8")
 	)
 	(junction
 		(at 240.03 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3e8283cf-de8b-4329-9296-9db413295ed8")
+		(uuid "39a1df39-eb90-4685-ac65-e4624292e76d")
 	)
 	(junction
-		(at 259.08 115.57)
+		(at 113.03 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42765a64-a393-4f7c-b4ea-85e0ae4b30ab")
+		(uuid "3be75287-cfc9-4337-9bb8-50e0094c328f")
 	)
 	(junction
-		(at 240.03 165.1)
+		(at 256.54 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "461bd8b3-0629-4ba9-b94c-7f6d5c403906")
+		(uuid "3d425edc-7710-4cc4-99cf-09ce8004976d")
+	)
+	(junction
+		(at 207.01 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cf0ec48-7f35-4b6b-a09c-0be0605248bb")
 	)
 	(junction
 		(at 189.23 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4daa42db-f56c-4b17-ba11-1ce8624410ea")
-	)
-	(junction
-		(at 114.3 158.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4df1e3b2-5ab6-4a3d-a7e7-6cdca18ead19")
 	)
 	(junction
 		(at 101.6 109.22)
@@ -1962,28 +1974,28 @@
 		(uuid "57d37b0b-6ad9-49b6-808e-9738a0038fc3")
 	)
 	(junction
+		(at 223.52 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5de8f92f-539a-43a6-bfa6-f96681019ba4")
+	)
+	(junction
 		(at 224.79 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "604c63e6-672c-40a5-b30d-7f76186b3ead")
 	)
 	(junction
-		(at 259.08 143.51)
+		(at 260.35 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6b7249a2-5aec-4378-8747-d39b4cbdcd2c")
+		(uuid "6b64c94a-9322-45ec-a3bc-57680095993f")
 	)
 	(junction
 		(at 173.99 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f38fd4d-37fa-488a-bbfd-20f4e57ee3bb")
-	)
-	(junction
-		(at 207.01 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "705e5de6-703b-4dfd-8ef3-db33c7df1ec7")
 	)
 	(junction
 		(at 135.89 109.22)
@@ -2010,18 +2022,6 @@
 		(uuid "9df3194d-1561-468c-9f13-7e96551c46bc")
 	)
 	(junction
-		(at 273.05 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9eaae449-99a0-40d4-b3a3-ee4c7303f6b5")
-	)
-	(junction
-		(at 190.5 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a396a716-3d23-4e08-90a8-a74cd5465733")
-	)
-	(junction
 		(at 119.38 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2034,28 +2034,28 @@
 		(uuid "b0ff55df-3ad3-449e-81ad-78a5204504cd")
 	)
 	(junction
+		(at 273.05 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b131bf6d-f9c0-4e34-ae8e-16e3613418e4")
+	)
+	(junction
 		(at 135.89 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b209da56-a179-41ad-b288-53be606d2a18")
 	)
 	(junction
+		(at 256.54 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "beb065ae-601b-49b7-b2bb-4aaa1e8b577b")
+	)
+	(junction
 		(at 132.08 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6881863-d201-4992-9608-0132e94c07a6")
-	)
-	(junction
-		(at 256.54 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0764ef5-cbb4-45e6-9c7c-1636115d19ca")
-	)
-	(junction
-		(at 256.54 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d715c72f-06ce-49b8-bcfe-7c3af394a0f9")
 	)
 	(junction
 		(at 189.23 115.57)
@@ -2070,6 +2070,12 @@
 		(uuid "df1027d4-4dff-49e5-98e7-d652e378250f")
 	)
 	(junction
+		(at 190.5 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2e19c35-39d3-4ad8-9dbc-d72d2eaf80f4")
+	)
+	(junction
 		(at 171.45 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2081,27 +2087,15 @@
 		(color 0 0 0 0)
 		(uuid "f089577a-7d6d-485c-aa14-c82ce4f2c94b")
 	)
-	(junction
-		(at 190.5 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc7a8219-5ec3-45f5-9f59-d116932ba40b")
-	)
-	(junction
-		(at 223.52 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ffae4205-3092-41c7-a5ea-710ef3708829")
-	)
 	(wire
 		(pts
-			(xy 207.01 143.51) (xy 223.52 143.51)
+			(xy 190.5 161.29) (xy 190.5 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "04d2790a-7a56-4541-9ab2-3534f3c97b13")
+		(uuid "04869f62-649b-4577-b598-3867c16942ac")
 	)
 	(wire
 		(pts
@@ -2125,13 +2119,23 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 161.29) (xy 223.52 165.1)
+			(xy 240.03 161.29) (xy 240.03 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "08cb2de7-1f27-42ad-b0ac-9c5066e2d024")
+	)
+	(wire
+		(pts
+			(xy 285.75 133.35) (xy 285.75 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09850113-e198-4da1-83f5-5a4fd3cd30f1")
 	)
 	(wire
 		(pts
@@ -2145,13 +2149,13 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 143.51) (xy 205.74 143.51)
+			(xy 113.03 158.75) (xy 132.08 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0de8a1ed-53d8-49f9-9fa1-0f9ee3e1275a")
+		(uuid "0f23dc08-ca79-4fdb-b813-736a3430a58e")
 	)
 	(wire
 		(pts
@@ -2162,6 +2166,16 @@
 			(type default)
 		)
 		(uuid "1074e1a1-8a4c-4625-bb5b-0df175993372")
+	)
+	(wire
+		(pts
+			(xy 285.75 153.67) (xy 280.67 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1433bea7-e65e-4217-bf4d-446ba08673a7")
 	)
 	(wire
 		(pts
@@ -2185,17 +2199,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 153.67) (xy 182.88 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18e33e64-9c3b-4822-836f-b56dfc49ddd4")
-	)
-	(wire
-		(pts
-			(xy 240.03 143.51) (xy 240.03 146.05)
+			(xy 256.54 143.51) (xy 256.54 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2205,23 +2209,23 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 153.67) (xy 280.67 153.67)
+			(xy 207.01 143.51) (xy 207.01 146.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1c26fae2-4c43-48ee-a866-7cae427f6a99")
+		(uuid "1e0e5f64-40cc-4852-b1de-54fede12dc7a")
 	)
 	(wire
 		(pts
-			(xy 259.08 115.57) (xy 275.59 115.57)
+			(xy 240.03 165.1) (xy 256.54 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2923f516-f692-4459-af9e-dbe1a0780b08")
+		(uuid "260b01eb-a7c5-49a9-bdb0-09c356708331")
 	)
 	(wire
 		(pts
@@ -2255,53 +2259,33 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 133.35) (xy 267.97 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "332e27d1-3951-463f-9e6a-2243b7127c34")
-	)
-	(wire
-		(pts
-			(xy 240.03 165.1) (xy 256.54 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33693664-97e1-4bf2-a219-86fb76abd2d9")
-	)
-	(wire
-		(pts
 			(xy 198.12 153.67) (xy 199.39 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34188229-f45d-4202-a851-9afb9beec0aa")
+		(uuid "2efd7a40-f85d-4b0e-bc56-c7bed261b330")
 	)
 	(wire
 		(pts
-			(xy 247.65 153.67) (xy 248.92 153.67)
+			(xy 223.52 165.1) (xy 240.03 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31760230-04d3-4791-a643-f60cf7b35b21")
+	)
+	(wire
+		(pts
+			(xy 264.16 153.67) (xy 265.43 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "34c1555e-7408-4cab-aac7-1d4461c5294b")
-	)
-	(wire
-		(pts
-			(xy 275.59 143.51) (xy 273.05 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37872aeb-b39c-42fd-946f-9f7683c9609d")
 	)
 	(wire
 		(pts
@@ -2315,26 +2299,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 143.51) (xy 190.5 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "381df5bc-454c-43b5-8539-f7bd81e02a83")
-	)
-	(wire
-		(pts
-			(xy 190.5 161.29) (xy 190.5 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "399aec50-777e-417b-b6ba-a9cea21b56ec")
-	)
-	(wire
-		(pts
 			(xy 135.89 132.08) (xy 135.89 151.13)
 		)
 		(stroke
@@ -2342,6 +2306,16 @@
 			(type default)
 		)
 		(uuid "39be1d99-271e-4ccb-a83c-2c2a268cd021")
+	)
+	(wire
+		(pts
+			(xy 207.01 161.29) (xy 207.01 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e9031f-a78d-4d4e-a4fd-0fdbeff119a0")
 	)
 	(wire
 		(pts
@@ -2355,16 +2329,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 143.51) (xy 259.08 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a9dc12e-cfb1-4f6b-884f-5096f6667645")
-	)
-	(wire
-		(pts
 			(xy 146.05 109.22) (xy 148.59 109.22)
 		)
 		(stroke
@@ -2375,17 +2339,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 125.73) (xy 259.08 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "403630f6-d319-4985-97b7-964eed11b51f")
-	)
-	(wire
-		(pts
-			(xy 231.14 153.67) (xy 232.41 153.67)
+			(xy 247.65 153.67) (xy 248.92 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2412,6 +2366,16 @@
 			(type default)
 		)
 		(uuid "475de627-4997-4fdb-a5c1-0f603256a8b5")
+	)
+	(wire
+		(pts
+			(xy 181.61 153.67) (xy 182.88 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d405acf-8958-4f4b-8b50-b32e95e237fb")
 	)
 	(wire
 		(pts
@@ -2455,73 +2419,23 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 133.35) (xy 283.21 153.67)
+			(xy 223.52 161.29) (xy 223.52 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "575e81a4-c433-4545-a715-85cc15d6320b")
+		(uuid "6212769e-beb8-45ba-a02d-afbc55456a38")
 	)
 	(wire
 		(pts
-			(xy 242.57 143.51) (xy 256.54 143.51)
+			(xy 256.54 143.51) (xy 273.05 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "583fb1aa-2b6f-4f02-8cef-024863108535")
-	)
-	(wire
-		(pts
-			(xy 223.52 143.51) (xy 224.79 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58a5a5de-d59a-493d-8f0a-1b5f388c6f49")
-	)
-	(wire
-		(pts
-			(xy 207.01 161.29) (xy 207.01 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c12c87a-a485-494a-b58a-b60f1c7a3f52")
-	)
-	(wire
-		(pts
-			(xy 275.59 140.97) (xy 275.59 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65f96bf3-6919-42b6-aa0e-e89a2bbd54b1")
-	)
-	(wire
-		(pts
-			(xy 207.01 143.51) (xy 207.01 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66245aa8-7efc-4709-8c78-8b26c4957f3c")
-	)
-	(wire
-		(pts
-			(xy 275.59 125.73) (xy 275.59 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "669e89d7-2bb4-407d-98c5-f0a25368fb42")
+		(uuid "64abc032-a89a-41c1-a4a6-cfeb2a2558ff")
 	)
 	(wire
 		(pts
@@ -2532,16 +2446,6 @@
 			(type default)
 		)
 		(uuid "68298200-898e-45d0-b405-8988ffec44be")
-	)
-	(wire
-		(pts
-			(xy 259.08 140.97) (xy 259.08 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69c185a0-1ddd-49a9-b253-5fe44a5adebb")
 	)
 	(wire
 		(pts
@@ -2575,16 +2479,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 158.75) (xy 114.3 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dab5499-860f-496c-84bf-38b1a8464166")
-	)
-	(wire
-		(pts
 			(xy 176.53 83.82) (xy 179.07 83.82)
 		)
 		(stroke
@@ -2592,16 +2486,6 @@
 			(type default)
 		)
 		(uuid "706bbc67-608c-435d-863c-76f4caa5bb92")
-	)
-	(wire
-		(pts
-			(xy 273.05 143.51) (xy 273.05 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7176f875-d318-466a-948e-94f16be1768c")
 	)
 	(wire
 		(pts
@@ -2615,6 +2499,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 165.1) (xy 223.52 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750cb786-9d54-44b7-b670-b4f2e033790a")
+	)
+	(wire
+		(pts
 			(xy 189.23 140.97) (xy 189.23 143.51)
 		)
 		(stroke
@@ -2625,13 +2519,13 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 165.1) (xy 240.03 165.1)
+			(xy 273.05 143.51) (xy 278.13 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7600844c-fc99-498f-85e9-5c4618d8e73f")
+		(uuid "79dbf18a-eb57-47ba-9006-1fa6781f2c02")
 	)
 	(wire
 		(pts
@@ -2645,7 +2539,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 143.51) (xy 256.54 146.05)
+			(xy 273.05 143.51) (xy 273.05 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2665,13 +2559,13 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 151.13) (xy 114.3 151.13)
+			(xy 190.5 143.51) (xy 207.01 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8bb5b435-d190-4660-af07-93c5c8aad647")
+		(uuid "8c249ead-da3a-46a6-aa2d-99cbf62a7fcc")
 	)
 	(wire
 		(pts
@@ -2695,7 +2589,17 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 161.29) (xy 256.54 165.1)
+			(xy 189.23 143.51) (xy 190.5 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eb3e5d4-a52c-4e87-b340-453a13613d0f")
+	)
+	(wire
+		(pts
+			(xy 273.05 161.29) (xy 273.05 165.1)
 		)
 		(stroke
 			(width 0)
@@ -2715,13 +2619,53 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 165.1) (xy 273.05 161.29)
+			(xy 223.52 143.51) (xy 223.52 146.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "961c4316-90f5-47a8-895f-29338359fb39")
+		(uuid "93625ef9-9fab-4af2-b3fd-29084efc0416")
+	)
+	(wire
+		(pts
+			(xy 207.01 143.51) (xy 223.52 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93dab566-3f82-4a21-9b20-dacace58fa93")
+	)
+	(wire
+		(pts
+			(xy 240.03 143.51) (xy 256.54 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9478f44c-db64-4b34-8ceb-020ea86d968b")
+	)
+	(wire
+		(pts
+			(xy 113.03 149.86) (xy 113.03 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95f16f28-4ec8-42c9-87f4-8f42a8e06a5d")
+	)
+	(wire
+		(pts
+			(xy 267.97 133.35) (xy 270.51 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96e9278c-dd40-4268-bc06-bb4ef25e0c18")
 	)
 	(wire
 		(pts
@@ -2735,7 +2679,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 143.51) (xy 223.52 146.05)
+			(xy 240.03 143.51) (xy 240.03 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2752,16 +2696,6 @@
 			(type default)
 		)
 		(uuid "986e1aa8-e486-46a9-bdd1-7d76f5947fc8")
-	)
-	(wire
-		(pts
-			(xy 240.03 143.51) (xy 242.57 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98f166eb-f9c3-4f8a-b697-bcf865f350ad")
 	)
 	(wire
 		(pts
@@ -2785,13 +2719,23 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 143.51) (xy 240.03 143.51)
+			(xy 278.13 140.97) (xy 278.13 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d09c5a6-d23e-47d5-b689-14954541747b")
+		(uuid "9ccaf1ec-8f2c-46b1-8428-f467c0cda1f5")
+	)
+	(wire
+		(pts
+			(xy 223.52 143.51) (xy 240.03 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2814f44-8ef4-43e3-a8d8-2afbe3a39fcd")
 	)
 	(wire
 		(pts
@@ -2825,26 +2769,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 143.51) (xy 207.01 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa6a3b85-edd3-41cf-af9a-a5660f9d34c8")
-	)
-	(wire
-		(pts
-			(xy 189.23 143.51) (xy 190.5 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac0fa6f6-ceb5-403f-b0bc-ccb879e460c9")
-	)
-	(wire
-		(pts
 			(xy 171.45 140.97) (xy 171.45 143.51)
 		)
 		(stroke
@@ -2865,7 +2789,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 91.44) (xy 114.3 91.44)
+			(xy 260.35 140.97) (xy 260.35 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af004634-71bb-4bf1-8864-6082009ae76e")
+	)
+	(wire
+		(pts
+			(xy 110.49 149.86) (xy 113.03 149.86)
 		)
 		(stroke
 			(width 0)
@@ -2882,6 +2816,26 @@
 			(type default)
 		)
 		(uuid "b2eaa587-7729-4496-8ed0-1b115f565bc1")
+	)
+	(wire
+		(pts
+			(xy 190.5 165.1) (xy 207.01 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b32f7fa6-da22-4fc6-95d1-1693ee6296e9")
+	)
+	(wire
+		(pts
+			(xy 231.14 153.67) (xy 232.41 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5947371-37d9-467f-a615-b886650bdea3")
 	)
 	(wire
 		(pts
@@ -2935,23 +2889,13 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 158.75) (xy 132.08 158.75)
+			(xy 92.71 158.75) (xy 113.03 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "be47e93a-200e-4a12-b6d5-0c38d1511858")
-	)
-	(wire
-		(pts
-			(xy 264.16 153.67) (xy 265.43 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "becfc3a4-a866-4e0c-a7dd-75be8753daca")
 	)
 	(wire
 		(pts
@@ -2975,16 +2919,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 99.06) (xy 114.3 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2ecf26b-5562-403b-8d74-9c27a29e3d92")
-	)
-	(wire
-		(pts
 			(xy 166.37 81.28) (xy 179.07 81.28)
 		)
 		(stroke
@@ -3005,26 +2939,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 165.1) (xy 223.52 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5b67c1b-861e-4be3-b059-935fc1206464")
-	)
-	(wire
-		(pts
-			(xy 259.08 143.51) (xy 273.05 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c663766c-022d-434b-8443-db839f8da41d")
-	)
-	(wire
-		(pts
 			(xy 179.07 133.35) (xy 181.61 133.35)
 		)
 		(stroke
@@ -3035,33 +2949,13 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 115.57) (xy 259.08 115.57)
+			(xy 224.79 115.57) (xy 278.13 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c779ff67-c279-46a1-82d7-d07822d496f8")
-	)
-	(wire
-		(pts
-			(xy 256.54 165.1) (xy 273.05 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9553506-337c-43b9-bab9-2ef7de486178")
-	)
-	(wire
-		(pts
-			(xy 214.63 153.67) (xy 215.9 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cad0193a-9209-4301-aeea-f74d4aaab9c6")
 	)
 	(wire
 		(pts
@@ -3075,13 +2969,33 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 165.1) (xy 207.01 165.1)
+			(xy 278.13 125.73) (xy 278.13 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d35475be-4a4a-4009-a751-22be4597e4da")
+		(uuid "d10f8359-e913-4271-b0e6-1362bb1b362c")
+	)
+	(wire
+		(pts
+			(xy 256.54 165.1) (xy 273.05 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daa7fab0-0cdb-4624-9e4c-38ab4dfdcee5")
+	)
+	(wire
+		(pts
+			(xy 190.5 143.51) (xy 190.5 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db43a0de-906c-4770-a2fd-a25b7dca0cf3")
 	)
 	(wire
 		(pts
@@ -3165,7 +3079,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 161.29) (xy 240.03 165.1)
+			(xy 256.54 161.29) (xy 256.54 165.1)
 		)
 		(stroke
 			(width 0)
@@ -3195,13 +3109,13 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 133.35) (xy 251.46 133.35)
+			(xy 214.63 153.67) (xy 215.9 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f59dd46f-dc46-4c9a-845b-ac86ddda6fac")
+		(uuid "f4b17a40-2933-45c5-b223-f2573e529eea")
 	)
 	(wire
 		(pts
@@ -3212,6 +3126,16 @@
 			(type default)
 		)
 		(uuid "f62d7c4d-2c41-43ca-87ad-1b2e216b4cf0")
+	)
+	(wire
+		(pts
+			(xy 250.19 133.35) (xy 252.73 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7f83e8b-4a5c-4e44-ab03-ee091f50af65")
 	)
 	(wire
 		(pts
@@ -3318,30 +3242,6 @@
 		(uuid "0c4718cd-5f10-45bc-976b-fca5786194f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 76.2823 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "COL0"
-		(shape input)
-		(at 68.58 135.89 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1471c742-022c-4ae0-9d02-e498a6984041")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.4033 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3499,7 +3399,7 @@
 	)
 	(global_label "EC1SB"
 		(shape input)
-		(at 111.76 91.44 90)
+		(at 110.49 149.86 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3509,7 +3409,7 @@
 		)
 		(uuid "4180de33-782b-4950-bfcd-0a302d8ca399")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.76 82.3468 90)
+			(at 110.49 140.7668 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3521,7 +3421,7 @@
 			)
 		)
 	)
-	(global_label "ROW3"
+	(global_label "COL0"
 		(shape input)
 		(at 27.94 133.35 180)
 		(fields_autoplaced yes)
@@ -3531,9 +3431,9 @@
 			)
 			(justify right)
 		)
-		(uuid "490dd91f-1387-43a5-821a-61106d3f75a3")
+		(uuid "4b0cb904-16d2-4c68-aa14-2fb01f48ec80")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.6934 133.35 0)
+			(at 20.1167 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3571,7 +3471,7 @@
 	)
 	(global_label "COL1"
 		(shape input)
-		(at 68.58 133.35 0)
+		(at 68.58 135.89 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3581,7 +3481,7 @@
 		)
 		(uuid "5da0fe00-18da-410b-8700-eafad4b87157")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.4033 133.35 0)
+			(at 76.4033 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3787,7 +3687,7 @@
 	)
 	(global_label "EC1SA"
 		(shape input)
-		(at 101.6 91.44 0)
+		(at 101.6 151.13 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3797,7 +3697,7 @@
 		)
 		(uuid "b95b90c9-e977-4038-8347-450a84ad48dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.5118 91.44 0)
+			(at 110.5118 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3811,7 +3711,7 @@
 	)
 	(global_label "COL2"
 		(shape input)
-		(at 68.58 130.81 0)
+		(at 68.58 133.35 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3821,7 +3721,7 @@
 		)
 		(uuid "d43942f9-f9ad-493e-9a6a-268dd82be818")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.4033 130.81 0)
+			(at 76.4033 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3830,30 +3730,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "ROW3"
-		(shape input)
-		(at 92.71 99.06 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "edc8fece-7abf-4a1d-9f35-4c4b2aaea6b8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 84.4634 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -3931,7 +3807,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 259.08 133.35 0)
+		(at 207.01 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3941,7 +3817,7 @@
 		(dnp no)
 		(uuid "0607c36d-0832-4efd-b0a2-348b91146d21")
 		(property "Reference" "D28"
-			(at 267.462 124.206 0)
+			(at 198.628 162.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3951,7 +3827,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 267.462 126.746 0)
+			(at 198.628 160.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3961,7 +3837,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 260.35 140.97 0)
+			(at 205.74 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3973,7 +3849,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 261.62 142.875 0)
+			(at 204.47 144.145 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3985,7 +3861,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 259.08 133.35 0)
+			(at 207.01 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4122,7 +3998,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 114.3 95.25 90)
+		(at 113.03 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4133,7 +4009,7 @@
 		(fields_autoplaced yes)
 		(uuid "0cdef153-36d9-4db8-b33b-77198fbbf7ee")
 		(property "Reference" "D11"
-			(at 116.84 93.9799 90)
+			(at 115.57 153.6699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4144,7 +4020,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 116.84 96.5199 90)
+			(at 115.57 156.2099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4155,7 +4031,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 114.3 95.25 0)
+			(at 113.03 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4166,7 +4042,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 114.3 95.25 0)
+			(at 113.03 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4177,7 +4053,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 114.3 95.25 0)
+			(at 113.03 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,7 +4064,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 114.3 95.25 0)
+			(at 113.03 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4075,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 114.3 95.25 0)
+			(at 113.03 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4391,7 +4267,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 275.59 133.35 0)
+		(at 260.35 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4401,7 +4277,7 @@
 		(dnp no)
 		(uuid "23092809-db4e-4eb6-9eef-99a44d58af7b")
 		(property "Reference" "D29"
-			(at 283.21 124.206 0)
+			(at 267.97 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4411,7 +4287,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 283.21 126.746 0)
+			(at 267.97 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4421,7 +4297,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 276.86 140.97 0)
+			(at 261.62 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4433,7 +4309,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 278.13 142.875 0)
+			(at 262.89 142.875 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4445,7 +4321,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 275.59 133.35 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4551,110 +4427,6 @@
 			(project "orcapad"
 				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
 					(reference "SW6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148")
-		(at 114.3 154.94 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3472f74d-f21f-466b-8d9b-18858121fdfa")
-		(property "Reference" "D7"
-			(at 116.84 153.6699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 116.84 156.2099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 114.3 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 114.3 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 114.3 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 114.3 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 114.3 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea3ec057-14b0-4134-878e-2af019fba94c")
-		)
-		(pin "2"
-			(uuid "ea8f6cb4-c01e-4b21-8ac2-89f3d9391ab2")
-		)
-		(instances
-			(project "orcapad"
-				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
-					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -5384,7 +5156,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 207.01 153.67 180)
+		(at 223.52 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5394,7 +5166,7 @@
 		(dnp no)
 		(uuid "66e1c816-edf9-4621-a570-f7c4b7581d9b")
 		(property "Reference" "D22"
-			(at 198.628 162.814 0)
+			(at 215.138 162.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5404,7 +5176,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 198.628 160.274 0)
+			(at 215.138 160.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5414,7 +5186,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 205.74 146.05 0)
+			(at 222.25 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5426,7 +5198,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 204.47 144.145 0)
+			(at 220.98 144.145 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5438,7 +5210,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 207.01 153.67 0)
+			(at 223.52 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5789,86 +5561,6 @@
 			(project "orcapad"
 				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
 					(reference "SW4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 106.68 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "79914242-d21f-4e3d-bc55-43981ec45955")
-		(property "Reference" "SW9"
-			(at 106.68 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 106.68 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 106.68 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 106.68 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "82742489-0b82-4939-9312-d4c6a8991ebc")
-		)
-		(pin "1"
-			(uuid "5404a857-c51a-45ab-b340-ff57c7b870d1")
-		)
-		(instances
-			(project "orcapad"
-				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
-					(reference "SW9")
 					(unit 1)
 				)
 			)
@@ -6600,7 +6292,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 273.05 153.67 180)
+		(at 278.13 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6610,6 +6302,180 @@
 		(dnp no)
 		(uuid "aa1feb63-4c71-4f32-af51-52aa9dbd3008")
 		(property "Reference" "D26"
+			(at 286.512 124.206 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 286.512 126.746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 279.4 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
+			(at 280.67 142.875 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 278.13 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4a4525a-9181-4f46-8b26-06d2f30fe74d")
+		)
+		(pin "4"
+			(uuid "5ce7e324-2b29-47a6-ba9a-6ccee6f1f572")
+		)
+		(pin "3"
+			(uuid "bceee526-ac5d-480f-9ab5-89c9cfe17ed4")
+		)
+		(pin "2"
+			(uuid "1f509328-8bb2-4e57-aa33-a033893d39aa")
+		)
+		(instances
+			(project "orcapad"
+				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:SK6812MINI-E")
+		(at 240.03 153.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa6a16cb-dda6-4066-be99-f6b71602d195")
+		(property "Reference" "D23"
+			(at 231.648 162.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812MINI-E"
+			(at 231.648 160.274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 238.76 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
+			(at 237.49 144.145 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 240.03 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eee4afff-fd10-43d2-8736-55e0d589cbaf")
+		)
+		(pin "4"
+			(uuid "312f6f45-8c07-499c-a558-56f49cdbc6a9")
+		)
+		(pin "3"
+			(uuid "5f19173d-31d4-4835-b5a9-3f6f48d27d2f")
+		)
+		(pin "2"
+			(uuid "09f871aa-0bdc-4520-a3d4-12c503d841a2")
+		)
+		(instances
+			(project "orcapad"
+				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
+					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:SK6812MINI-E")
+		(at 273.05 153.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae64dc3b-eb46-46dd-8767-aa501038ac47")
+		(property "Reference" "D25"
 			(at 264.668 162.814 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6655,180 +6521,6 @@
 		)
 		(property "Description" "RGB LED with integrated controller"
 			(at 273.05 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d4a4525a-9181-4f46-8b26-06d2f30fe74d")
-		)
-		(pin "4"
-			(uuid "5ce7e324-2b29-47a6-ba9a-6ccee6f1f572")
-		)
-		(pin "3"
-			(uuid "bceee526-ac5d-480f-9ab5-89c9cfe17ed4")
-		)
-		(pin "2"
-			(uuid "1f509328-8bb2-4e57-aa33-a033893d39aa")
-		)
-		(instances
-			(project "orcapad"
-				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
-					(reference "D26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:SK6812MINI-E")
-		(at 223.52 153.67 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa6a16cb-dda6-4066-be99-f6b71602d195")
-		(property "Reference" "D23"
-			(at 215.138 162.814 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6812MINI-E"
-			(at 215.138 160.274 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 222.25 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 220.98 144.145 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller"
-			(at 223.52 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eee4afff-fd10-43d2-8736-55e0d589cbaf")
-		)
-		(pin "4"
-			(uuid "312f6f45-8c07-499c-a558-56f49cdbc6a9")
-		)
-		(pin "3"
-			(uuid "5f19173d-31d4-4835-b5a9-3f6f48d27d2f")
-		)
-		(pin "2"
-			(uuid "09f871aa-0bdc-4520-a3d4-12c503d841a2")
-		)
-		(instances
-			(project "orcapad"
-				(path "/3092725f-cf94-4778-a3df-ba0bb40a385b"
-					(reference "D23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:SK6812MINI-E")
-		(at 256.54 153.67 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ae64dc3b-eb46-46dd-8767-aa501038ac47")
-		(property "Reference" "D25"
-			(at 248.158 162.814 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6812MINI-E"
-			(at 248.158 160.274 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 255.27 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 254 144.145 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller"
-			(at 256.54 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7123,7 +6815,7 @@
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
-		(at 240.03 153.67 180)
+		(at 256.54 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7133,7 +6825,7 @@
 		(dnp no)
 		(uuid "ba8b57fa-7cc2-4930-a9b8-75e39562e1db")
 		(property "Reference" "D24"
-			(at 231.648 162.814 0)
+			(at 248.158 162.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7143,7 +6835,7 @@
 			)
 		)
 		(property "Value" "SK6812MINI-E"
-			(at 231.648 160.274 0)
+			(at 248.158 160.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7153,7 +6845,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
-			(at 238.76 146.05 0)
+			(at 255.27 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7165,7 +6857,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5149201.pdf"
-			(at 237.49 144.145 0)
+			(at 254 144.145 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7177,7 +6869,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 240.03 153.67 0)
+			(at 256.54 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
