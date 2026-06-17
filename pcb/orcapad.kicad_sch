@@ -2359,16 +2359,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 153.67) (xy 166.37 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "475de627-4997-4fdb-a5c1-0f603256a8b5")
-	)
-	(wire
-		(pts
 			(xy 181.61 153.67) (xy 182.88 153.67)
 		)
 		(stroke
@@ -3156,30 +3146,6 @@
 			(type default)
 		)
 		(uuid "fa418543-4cfa-4910-bf9d-5e4dd358485b")
-	)
-	(global_label "DLED"
-		(shape input)
-		(at 163.83 153.67 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "010cd29d-83f7-414a-b443-7ff96df1b170")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.1277 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(global_label "COL0"
 		(shape input)
