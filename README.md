@@ -1,9 +1,5 @@
 # Orcapad
-A screenshot of your overall hackpad
-A screenshot of your schematic
-A screenshot of your PCB
-A screenshot of your case and how it'll fit together
-a BOM for your parts
+A macropad with 9 keys, a rotary encoder, an OLED screen, and a few LEDs! Made to streamline Onshape CAD development.
 
 ## Features:
 - 128x32 OLED Display with basic informational UI
@@ -34,7 +30,7 @@ Orcapad uses [QMK](https://qmk.fm/) firmware.
    - When on layers 1-3: the "home screen" shows:<img width="800" height="195" alt="orcapad_orca_spin_hm_screen_demo" src="https://github.com/user-attachments/assets/328fd2dd-225e-4231-9b0e-69ef4be055dc" />
    - When on layer 4: the "rgb screen" shows:<img width="930" height="232" alt="orcapad_orca_spin_rgb_screen_demo" src="https://github.com/user-attachments/assets/eac9277b-dde2-422c-8d2e-b12f547277a6" />
 
-I'm planning to add RAW Hid support so that the volume slider actually shows system volume level
+I'm planning to add RAW Hid support so that the volume slider actually shows system volume level, and VIM support
 
 ## BOM
 - 1x SEED XIAO RP2040
@@ -50,3 +46,13 @@ I'm planning to add RAW Hid support so that the volume slider actually shows sys
 
 ### Exploded view:
 <img width="563" height="1048" alt="Screenshot 2026-06-18 175832" src="https://github.com/user-attachments/assets/1e68025c-04b0-4621-ad42-4d0d616d33b5" />
+
+## Credits!
+### Designs from carotart on PngTree in my OLED GUI and on my encoder's knob:
+orca PNG Designed By carotart from https://pngtree.com/freepng/dynamic-black-and-white-killer-whale-designs-portraying-marine-life-strength-with-playful-curvature-in-unique-glyph-compositions-for-branding-suite-vector_23644140.html?sol=downref&id=bef
+### I used some hackclub and stardance challenge logos on my PCB:
+https://pfp.hackclub.com/sources
+### 3D-Model for DSA keycaps by zim cad:
+https://grabcad.com/library/dsa-keycap-for-cherry-mx-switches-1
+### Other assets were probably from the following site's "Resource's and Tips" section:
+https://hackpad.hackclub.com/resources
