@@ -1,9 +1,0 @@
-(version 1)
-(rule "Ignore edge clearance for LEDs"
-	(constraint edge_clearance (min 0.2mm))
-	(condition "A.memberOfGroup('LEDs')"))
-(version 2)
-(rule "Ignore edge clearance for LEDs"
-	(constraint silk_clearance)
-	(severity ignore)
-	(condition "A.memberOfFootprint('footprints:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM') || A.memberOfFootprint('KiCad-SSD1306-0.91-OLED-4pin-128x32:SSD1306-0.91-OLED-4pin-128x32') || A.memberOfFootprint('G**')"))
