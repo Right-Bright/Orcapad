@@ -23,14 +23,17 @@ For macros & mapping checkout the [Firmware section](https://github.com/Right-Br
 ## CAD
 It is held together with M3 screws & heatset inserts. It uses 3 3D-Printed pieces: one as the bottom , one as the top, and one thin layer in the middle to act as a diffusion layer for the LEDs. \
 \
-<img width="1650" height="1132" alt="Screenshot 2026-06-18 152912" src="https://github.com/user-attachments/assets/8bc5f5a3-a0e3-4225-9e6e-9f825c12f009" />
+<img width="510" height="350" alt="Orcapad" src="https://github.com/user-attachments/assets/9bebb12c-297d-4938-97e6-006d6d3acb43" />
+
 
 ## PCB
 ### Schematic:
-<img width="1512" height="1041" alt="Screenshot 2026-07-31 163854" src="https://github.com/user-attachments/assets/279ddb61-139d-49de-8925-97785da60b0a" />
+<img width="479" height="330" alt="Orcapad_schematic" src="https://github.com/user-attachments/assets/87f2680c-f2b5-4ab6-830a-44dd8f181553" />
+
 
 ### PCB:
-<img width="1347" height="932" alt="Screenshot 2026-07-31 163948" src="https://github.com/user-attachments/assets/0dcc7ee1-c49d-41a8-9ff0-d28b96050189" />
+<img width="496" height="329" alt="Orcapad_PCB" src="https://github.com/user-attachments/assets/fb4df9aa-96d9-408d-b4d8-94e2083282b6" /> <img width="494" height="330" alt="Orcapad_PCB_no_fill" src="https://github.com/user-attachments/assets/fc731123-8d15-4605-b26b-493408d6a1cd" />
+
 
 ## Firmware
 Orcapad uses [QMK](https://qmk.fm/) firmware.
@@ -84,13 +87,13 @@ I'm planning to add RAW Hid support so that the volume slider actually shows sys
 - 9x 1N4148 Diodes
 - 1x EC11 Rotary encoder
 - 1x 0.91" 128x32 OLED display
-- 14x SK6812 MINI-E LEDs
+- 14x SK6812 MINI-E RGB LEDs
 - 6x M3x16mm screws
 - 6x M3x5mmx4mm heatset inserts
 - 1x Case (3 3D-printed parts)
 
 ### Exploded view:
-<img width="563" height="1048" alt="Screenshot 2026-06-18 175832" src="https://github.com/user-attachments/assets/1e68025c-04b0-4621-ad42-4d0d616d33b5" />
+<img width="427" height="800" alt="Orcapad_exploded" src="https://github.com/user-attachments/assets/458762b8-50e9-4614-877f-1cb9302502d2" />
 
 ---
 ## Credits!
