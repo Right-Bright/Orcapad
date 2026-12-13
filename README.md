@@ -1,4 +1,6 @@
 # Orcapad
+### NOTE: This is currently non-functional. A version with functional RGB & keycodes can be found in the debug branch of this repo.
+
 A macropad with 9 keys, a rotary encoder, an OLED screen, and a few LEDs! Made to streamline Onshape CAD development.
 
 ## Features:
