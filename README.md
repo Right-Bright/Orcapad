@@ -20,22 +20,10 @@ A macropad with 9 keys, a rotary encoder, an OLED screen, and a few LEDs! Made t
 For more help consult the QMK Docs [here](https://docs.qmk.fm/flashing#raspberry-pi-rp2040-uf2) \
 For macros & mapping checkout the [Firmware section](https://github.com/Right-Bright/Orcapad/edit/main/README.md#default-layer-macros)
 
+## Troubleshooting
+If certain setting changes don't seem to be updating, you may have to nuke your RP2040. I recommend using Gadgetoid's [pico-universal-flash-nuke](https://github.com/Gadgetoid/pico-universal-flash-nuke.git)). Use it by flashing the same way as in [the section above](https://github.com/Right-Bright/Orcapad/tree/debug#how-to-use)
+
 ---
-## CAD
-It is held together with M3 screws & heatset inserts. It uses 3 3D-Printed pieces: one as the bottom , one as the top, and one thin layer in the middle to act as a diffusion layer for the LEDs. \
-\
-<img width="510" height="350" alt="Orcapad" src="assets/Orcapad.png" />
-
-
-## PCB
-### Schematic:
-<img width="479" height="330" alt="Orcapad_schematic" src="assets/Orcapad_schematic.png" />
-
-
-### PCB:
-<img width="496" height="329" alt="Orcapad_PCB" src="assets/Orcapad_PCB.png" /> <img width="494" height="330" alt="Orcapad_PCB_no_fill" src="assets/Orcapad_PCB_no_fill.png" />
-
-
 ## Firmware
 Orcapad uses [QMK](https://qmk.fm/) firmware.
 - The rotary encoder changes volume (left -> volume down, right -> volume up). Press to cycle layers.
@@ -76,9 +64,27 @@ RGB Layer** (4)
 
 - The OLED has two screens
    - When on layers 1-3: the "home screen" shows:<img width="800" height="195" alt="orcapad_orca_spin_hm_screen_demo" src="assets/orcapad_orca_spin_hm_screen_demo.gif" />
+   (Real resolution:<img width="128" height="32" alt="orcapad_orca_spin_hm_screen_demo" src="assets/orcapad_orca_spin_hm_screen_demo.gif" />)
    - When on layer 4: the "rgb screen" shows:<img width="930" height="232" alt="orcapad_orca_spin_rgb_screen_demo" src="assets/orcapad_orca_spin_rgb_screen_demo.gif" />
+     (Real resolution:<img width="128" height="32" alt="orcapad_orca_spin_rgb_screen_demo" src="assets/orcapad_orca_spin_rgb_screen_demo.gif" />)
 
 I'm planning to add RAW Hid support so that the volume slider actually shows system volume level, and VIM support for easier customization.
+
+## CAD
+It is held together with M3 screws & heatset inserts. It uses 3 3D-Printed pieces: one as the bottom , one as the top, and one thin layer in the middle to act as a diffusion layer for the LEDs. \
+\
+<img width="510" height="350" alt="Orcapad" src="assets/Orcapad.png" />
+
+
+## PCB
+### Schematic:
+<img width="479" height="330" alt="Orcapad_schematic" src="assets/Orcapad_schematic.png" />
+
+
+### PCB:
+<img width="496" height="329" alt="Orcapad_PCB" src="assets/Orcapad_PCB.png" /> <img width="494" height="330" alt="Orcapad_PCB_no_fill" src="assets/Orcapad_PCB_no_fill.png" />
+
+
 
 ---
 ## BOM
@@ -95,10 +101,6 @@ I'm planning to add RAW Hid support so that the volume slider actually shows sys
 
 ### Exploded view:
 <img width="427" height="800" alt="Orcapad_exploded" src="assets/Orcapad_exploded.png" />
-
----
-## Troubleshooting
-If certain setting changes don't seem to be updating, you may have to nuke your RP2040. I recommend using Gadgetoid's [pico-universal-flash-nuke](https://github.com/Gadgetoid/pico-universal-flash-nuke.git)). Use it by flashing the same way as in [How To Use](https://github.com/Right-Bright/Orcapad/tree/debug#how-to-use)
 
 ---
 ## Credits!
