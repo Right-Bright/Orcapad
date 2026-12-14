@@ -97,6 +97,10 @@ I'm planning to add RAW Hid support so that the volume slider actually shows sys
 <img width="427" height="800" alt="Orcapad_exploded" src="assets/Orcapad_exploded.png" />
 
 ---
+## Troubleshooting
+If certain setting changes don't seem to be updating, you may have to nuke your RP2040. I recommend using Gadgetoid's [pico-universal-flash-nuke](https://github.com/Gadgetoid/pico-universal-flash-nuke.git)). Use it by flashing the same way as in [How To Use](https://github.com/Right-Bright/Orcapad/tree/debug#how-to-use)
+
+---
 ## Credits!
 ### Shout out to [Hack Club](https://hackclub.com/) and their [Stardance Challenge ](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://stardance.hackclub.com/&ved=2ahUKEwj5_-_vlf6VAxWUg2oFHQwQK9oQFnoECA0QAQ&usg=AOvVaw32YblsOus84cRV8vLcz1gf) for inspiring me to make this macropad, and many more things that are to come!
 **Designs from carotart on PngTree in my OLED GUI and on my encoder's knob:**\
