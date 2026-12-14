@@ -12,10 +12,10 @@ A macropad with 9 keys, a rotary encoder, an OLED screen, and a few LEDs! Made t
 - Orca theme bc orcas are cool :)
 
 ## How To Use
-1. Hold the RESET (R) button on the XIAO RP2040 while plugging it in.
-2. Wait for OS to detect the device
-3. Drop the firmware.uf2 onto the RPI-RP2 drive.
-4. Wait for Orcapad to become available
+1. On the XIAO RP2040, hold the BOOTSEL (B) button while plugging it in OR double-tap the RESET (R) button.
+2. Wait for OS to detect the device.
+3. Drop the firmware.uf2 file (such as [orcapad_default.uf2](production/orcapad_default.uf2)) onto the RPI-RP2 drive.
+4. Wait for Orcapad to become available.
 
 For more help consult the QMK Docs [here](https://docs.qmk.fm/flashing#raspberry-pi-rp2040-uf2) \
 For macros & mapping checkout the [Firmware section](https://github.com/Right-Bright/Orcapad/edit/main/README.md#default-layer-macros)
